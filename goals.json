@@ -1,0 +1,9 @@
+{
+  "name": "Vikas",
+  "upi_id": "yourname@upi",
+  "goals": [
+    {"id": "phone", "title_hi": "फोन", "icon": "phone", "price": 20000, "raised": 0},
+    {"id": "home", "title_hi": "घर", "icon": "home", "price": 1800000, "raised": 0},
+    {"id": "cycle", "title_hi": "साइकिल", "icon": "cycle", "price": 6000, "raised": 0}
+  ]
+}
